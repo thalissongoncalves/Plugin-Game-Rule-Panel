@@ -1,0 +1,6 @@
+# GameRule Panel - Configurações Gerais
+
+# Idioma padrão (Disponíveis: pt_BR, en_US, es_ES)
+language: "pt_BR"
+
+# Outras configurações podem ser adicionadas aqui futuramente.

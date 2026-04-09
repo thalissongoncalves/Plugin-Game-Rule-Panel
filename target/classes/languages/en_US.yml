@@ -1,0 +1,232 @@
+# Translation: English (US)
+language-name: "English (US)"
+
+categories:
+  FAVORITES: "Favorites"
+  WORLD: "World"
+  PLAYER: "Player"
+  MOBS: "Mobs"
+  DROPS: "Drops & Loot"
+  ADMIN: "Chat & Admin"
+  OTHER: "Other"
+
+messages:
+  prefix: "&8[&bGameRule&8] &f"
+  no-permission: "&cYou don't have permission to use this command."
+  only-players: "&cOnly players can use this command."
+  reloaded: "&aSettings and languages reloaded!"
+  rule-updated: "&aGamerule &b%rule% &achanged to &f%value%&a."
+  integer-prompt: "&eType the new value for &b%rule% &eink chat (or 'cancel' to exit):"
+  integer-success: "&aValue of &b%rule% &aset to &f%value%&a."
+  integer-invalid: "&cInvalid value! Please enter an integer."
+  integer-cancelled: "&eChange cancelled."
+  integer-timeout: "&cTimeout. Change cancelled."
+  lang-changed: "&aLanguage changed to: &f%lang%&a."
+  lang-list: "&eAvailable languages: &f%langs%"
+  reset-success: "&c&l🧨 &fGamerule &b%rule% &freset in world &f%world%&f."
+  global-reset-success: "&c&l🧨 &fGamerule &b%rule% &freset GLOBALLY."
+  global-mode-on: "&6&lGLOBAL MODE: &aENABLED"
+  global-mode-off: "&6&lGLOBAL MODE: &cDISABLED"
+  preset-created: "&a&l💾 SUCCESS: &fPreset created as &b%name%"
+  preset-applied: "&a&l💾 SUCCESS: &fPreset applied: &b%name%"
+  preset-deleted: "&c&l🗑 SUCCESS: &fPreset deleted: &b%name%"
+  export-success: "&a&l📦 SUCCESS: &fBackup saved in &7exports/%world%.yml"
+  confirm-reset-all: "&c&l🧨 RESET ALL: &7Type '&fconfirm&7' in chat to reset ALL gamerules in world &f%world%"
+  search-prompt: "&8[&bGRP&8] &e&lRULE SEARCH:\n&fType the &bsearch term &fin chat to filter.\n&7Example: fire, spawn, mob\n&cType '&fcancel&c' to clear the filter and go back."
+  operation-cancelled: "&cOperation cancelled."
+  lang-not-found: "&cLanguage not found!"
+  temporary-rule: "&a&lTEMPORARY: &fRule &b%rule% &fset to &e%value% &ffor &a%mins% minutes&f."
+  reset-all-success: "&a&l🧨 SUCCESS: &fAll rules in world &b%world% &fhave been reset!"
+
+gui:
+  title: "&8GameRules Manager"
+  previous-page: "&ePrevious Page"
+  next-page: "&eNext Page"
+  current-page: "&7Page %page% of %total%"
+  lang-selector: "&eChange Language"
+  lang-selector-desc: "&7Click to switch language."
+  current-lang: "&7Current Language: &f%lang%"
+  click-to-toggle: "&7Click to toggle"
+  click-to-edit: "&7Click to edit value"
+  status-enabled: "&a&lENABLED"
+  status-disabled: "&c&lDISABLED"
+  value: "&7Current Value: &f%value%"
+  refresh-button: "&b&l🔄 REFRESH"
+  refresh-desc: "&7Click to reload the interface."
+  back-to-selector: "&c&l🔙 BACK TO SELECTOR"
+  back-desc: "&7Click to return to worlds."
+  # World Selector
+  select-world: "&8Select World"
+  compare-title: "&6Compare with..."
+  compare-mode-btn: "&6&l🔄 COMPARISON MODE"
+  compare-mode-desc1: "&7Click a world, then another"
+  compare-mode-desc2: "&7to see gamerule differences."
+  cancel-compare: "&cCancel Comparison"
+  world-item-prefix: "World: "
+  world-environment: "&7Environment: &f"
+  world-active-rules: "&7Active Rules: &f"
+  world-click-open: "&b» Click to Open «"
+  world-click-compare: "&e» Click to Compare «"
+  # Footer buttons
+  reset-all-btn: "&c&l🧨 RESET ALL"
+  reset-all-desc: "&7Resets all rules in this world."
+  search-btn: "&e&l🔍 SEARCH RULES"
+  filter-label: "&7Filter: &f"
+  filter-none: "None"
+  presets-btn: "&f&l🛠 PRESETS"
+  presets-desc: "&7Configure game profiles."
+  prev-page-btn: "&b&l« Previous"
+  prev-page-desc: "&7Go back a page."
+  next-page-btn: "&b&lNext »"
+  next-page-desc: "&7Go to next page."
+  history-btn: "&b&l📜 History"
+  history-desc: "&7View recent change logs."
+  # Global mode
+  global-on: "&a&l✔ GLOBAL MODE: ENABLED"
+  global-off: "&c&l✘ GLOBAL MODE: DISABLED"
+  global-desc1: "&7When active, all changes"
+  global-desc2: "&7are applied to ALL worlds."
+  # Rule item
+  rule-favorite: "&e⭐ Marked as Favorite"
+  rule-state: "&fCurrent State: "
+  rule-left-click: "&7🖱 &fLeft Click: &7Toggle"
+  rule-right-click: "&7🖱 &cRight Click: &7Reset"
+  rule-shift-click: "&7⌨ &eShift + Click: &7Favorite"
+  warning-label: "&c&l⚠ WARNING: &7"
+  # History menu
+  history-title: "&8&l📜 Change History"
+  history-page: "&fPage &e%page% &fof &e%total%"
+  history-prev: "&b« Previous"
+  history-back: "&c&l🔙 MAIN MENU"
+  history-back-desc: "&7Click to return to the menu."
+  history-next: "&bNext »"
+  entry-world: "&7World: &f"
+  entry-player: "&7Player: &f"
+  entry-old-value: "&7Old Value: &c"
+  entry-new-value: "&7New Value: &a"
+  # Presets menu
+  presets-title: "&8Manage Presets"
+  preset-create-btn: "&aCreate New Preset"
+  preset-create-desc1: "&7Creates a template from the"
+  preset-create-desc2: "&7current rules of this world."
+  preset-back: "&cBack to Panel"
+  preset-item-prefix: "Preset: "
+  preset-left-click: "&7Left Click: &aApply"
+  preset-shift-right: "&7Shift + Right: &cDelete"
+  # Comparison menu
+  compare-value: "&7Value: &e"
+  compare-different: "&c&lDIFFERENT"
+  compare-equal: "&f&lEQUAL"
+  compare-rule: "&7Rule: &f"
+  date-format: "MM/dd/yyyy hh:mm:ss a"
+
+translations:
+  doDaylightCycle:
+    name: "Daylight Cycle"
+    description: "Determines if the time advances naturally."
+    warning: "Pausing the cycle may affect villager farms."
+  doMobSpawning:
+    name: "Mob Spawning"
+    description: "Determines if mobs spawn naturally in the world."
+  keepInventory:
+    name: "Keep Inventory"
+    description: "Players keep their items upon death."
+  mobGriefing:
+    name: "Mob Griefing"
+    description: "Determines if mobs can modify blocks (e.g., Creeper explosions)."
+    warning: "Disabling this prevents Villagers from harvesting crops!"
+  doFireTick:
+    name: "Fire Spreading"
+    description: "Determines if fire spreads and consumes blocks."
+    warning: "Can destroy wooden structures very quickly!"
+  doWeatherCycle:
+    name: "Weather Cycle"
+    description: "Determines if the weather changes (rain, thunder)."
+  naturalRegeneration:
+    name: "Natural Regeneration"
+    description: "Players recover health naturally when hunger is full."
+  randomTickSpeed:
+    name: "Random Tick Speed"
+    description: "Speed at which plants grow and blocks update."
+    warning: "High values cause extreme LAG!"
+  spawnRadius:
+    name: "Spawn Radius"
+    description: "Radius around the spawn point where new players land."
+  doInsomnia:
+    name: "Insomnia (Phantoms)"
+    description: "Determines if Phantoms spawn for players who don't sleep."
+  doImmediateRespawn:
+    name: "Immediate Respawn"
+    description: "Players respawn instantly without the death screen."
+  doTraderSpawning:
+    name: "Wandering Trader Spawn"
+    description: "Determines if Wandering Traders appear in the world."
+  doPatrolSpawning:
+    name: "Patrol Spawning"
+    description: "Determines if Pillager patrols spawn."
+  drowningDamage:
+    name: "Drowning Damage"
+    description: "Determines if players take damage while drowning."
+  fallDamage:
+    name: "Fall Damage"
+    description: "Determines if players take damage when falling."
+  fireDamage:
+    name: "Fire Damage"
+    description: "Determines if players take damage from fire/lava."
+  freezeDamage:
+    name: "Freeze Damage"
+    description: "Determines if players take damage in powdered snow."
+  showDeathMessages:
+    name: "Death Messages"
+    description: "Displays messages in chat when someone dies."
+  commandBlockOutput:
+    name: "Command Block Output"
+    description: "Displays the log of commands executed by command blocks."
+  logAdminCommands:
+    name: "Log Admin Commands"
+    description: "Logs admin commands in the server log."
+  maxEntityCramming:
+    name: "Max Entity Cramming"
+    description: "Maximum number of entities allowed in a single block."
+  disableRaids:
+    name: "Disable Raids"
+    description: "Determines if village raids are disabled."
+  doEntityDrops:
+    name: "Entity Drops"
+    description: "Determines if entities drop items upon death."
+  doLeveling:
+    name: "Experience Gaining"
+    description: "Determines if players can gain experience levels."
+  doLimitedCrafting:
+    name: "Limited Crafting"
+    description: "Players only craft items whose recipes they've unlocked."
+  doMobLoot:
+    name: "Mob Looting"
+    description: "Determines if mobs drop items (that are not mob drops)."
+  doTileDrops:
+    name: "Block Drops"
+    description: "Determines if blocks drop items when broken."
+  doVinesSpread:
+    name: "Vines Spreading"
+    description: "Determines if vines grow and spread."
+  doWardenSpawning:
+    name: "Warden Spawning"
+    description: "Determines if Wardens spawn via shrieks."
+  globalSoundEvents:
+    name: "Global Sound Events"
+    description: "Some sounds (like Wither) are heard across the whole map."
+  playersSleepingPercentage:
+    name: "Sleeping Percentage"
+    description: "Percentage of players required to sleep to skip the night."
+  spawnChunkRadius:
+    name: "Spawn Chunk Radius"
+    description: "Determines the radius of chunks loaded around spawn."
+  tntExplosionDropDecay:
+    name: "TNT Drop Decay"
+    description: "Some items from TNT explosions are lost."
+  mobExplosionDropDecay:
+    name: "Mob Drop Decay"
+    description: "Some items from mob explosions are lost."
+  blockExplosionDropDecay:
+    name: "Block Drop Decay"
+    description: "Some items from block explosions are lost."

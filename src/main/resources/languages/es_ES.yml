@@ -1,0 +1,232 @@
+# Traducción: Español (ES)
+language-name: "Español (ES)"
+
+categories:
+  FAVORITES: "Favoritos"
+  WORLD: "Mundo"
+  PLAYER: "Jugador"
+  MOBS: "Criaturas"
+  DROPS: "Drops & Loot"
+  ADMIN: "Chat & Admin"
+  OTHER: "Otros"
+
+messages:
+  prefix: "&8[&bGameRule&8] &f"
+  no-permission: "&cNo tienes permiso para usar este comando."
+  only-players: "&cSolo los jugadores pueden usar este comando."
+  reloaded: "&a¡Configuraciones e idiomas recargados!"
+  rule-updated: "&aGamerule &b%rule% &acambiada a &f%value%&a."
+  integer-prompt: "&eEscribe el nuevo valor para &b%rule% &een el chat (ou 'cancelar' para salir):"
+  integer-success: "&aValor de &b%rule% &adefinido como &f%value%&a."
+  integer-invalid: "&c¡Valor inválido! Por favor, ingresa un número entero."
+  integer-cancelled: "&eCambio cancelado."
+  integer-timeout: "&cTiempo agotado. Cambio cancelado."
+  lang-changed: "&aIdioma cambiado a: &f%lang%&a."
+  lang-list: "&eIdiomas disponibles: &f%langs%"
+  reset-success: "&c&l🧨 &fGamerule &b%rule% &frestablecida en mundo &f%world%&f."
+  global-reset-success: "&c&l🧨 &fGamerule &b%rule% &frestablecida GLOBALMENTE."
+  global-mode-on: "&6&lMODO GLOBAL: &aACTIVADO"
+  global-mode-off: "&6&lMODO GLOBAL: &cDESACTIVADO"
+  preset-created: "&a&l💾 ÉXITO: &fPreset creado como &b%name%"
+  preset-applied: "&a&l💾 ÉXITO: &fPreset aplicado: &b%name%"
+  preset-deleted: "&c&l🗑 ÉXITO: &fPreset eliminado: &b%name%"
+  export-success: "&a&l📦 ÉXITO: &fBackup guardado en &7exports/%world%.yml"
+  confirm-reset-all: "&c&l🧨 RESTABLECER TODO: &7Escribe '&fconfirmar&7' en chat para restablecer TODAS las reglas en mundo &f%world%"
+  search-prompt: "&8[&bGRP&8] &e&lBUSCAR REGLAS:\n&fEscribe el &btérmino de búsqueda &fen el chat para filtrar.\n&7Ejemplo: fire, spawn, mob\n&cEscribe '&fcancelar&c' para limpiar el filtro y volver."
+  operation-cancelled: "&cOperación cancelada."
+  lang-not-found: "&c¡Idioma no encontrado!"
+  temporary-rule: "&a&lTEMPORAL: &fRegla &b%rule% &fdefinida como &e%value% &fpor &a%mins% minutos&f."
+  reset-all-success: "&a&l🧨 ÉXITO: &f¡Todas las reglas del mundo &b%world% &fhan sido restablecidas!"
+
+gui:
+  title: "&8Gestión de GameRules"
+  previous-page: "&ePágina Anterior"
+  next-page: "&eSiguiente Página"
+  current-page: "&7Página %page% de %total%"
+  lang-selector: "&eCambiar Idioma"
+  lang-selector-desc: "&7Haz clic para cambiar el idioma."
+  current-lang: "&7Idioma Actual: &f%lang%"
+  click-to-toggle: "&7Haz clic para alternar"
+  click-to-edit: "&7Haz clic para editar valor"
+  status-enabled: "&a&lACTIVADO"
+  status-disabled: "&c&lDESACTIVADO"
+  value: "&7Valor Actual: &f%value%"
+  refresh-button: "&b&l🔄 ACTUALIZAR"
+  refresh-desc: "&7Haz clic para recargar la interfaz."
+  back-to-selector: "&c&l🔙 VOLVER AL SELECTOR"
+  back-desc: "&7Haz clic para volver a los mundos."
+  # World Selector
+  select-world: "&8Seleccionar Mundo"
+  compare-title: "&6Comparar con..."
+  compare-mode-btn: "&6&l🔄 MODO COMPARACIÓN"
+  compare-mode-desc1: "&7Haz clic en un mundo, luego en otro"
+  compare-mode-desc2: "&7para ver las diferencias de gamerules."
+  cancel-compare: "&cCancelar Comparación"
+  world-item-prefix: "Mundo: "
+  world-environment: "&7Ambiente: &f"
+  world-active-rules: "&7Reglas Activas: &f"
+  world-click-open: "&b» Clic para Abrir «"
+  world-click-compare: "&e» Clic para Comparar «"
+  # Footer buttons
+  reset-all-btn: "&c&l🧨 RESTABLECER TODO"
+  reset-all-desc: "&7Restablece todas las reglas de este mundo."
+  search-btn: "&e&l🔍 BUSCAR REGLAS"
+  filter-label: "&7Filtro: &f"
+  filter-none: "Ninguno"
+  presets-btn: "&f&l🛠 PRESETS"
+  presets-desc: "&7Configura perfiles de juego."
+  prev-page-btn: "&b&l« Anterior"
+  prev-page-desc: "&7Volver página."
+  next-page-btn: "&b&lSiguiente »"
+  next-page-desc: "&7Avanzar página."
+  history-btn: "&b&l📜 Historial"
+  history-desc: "&7Ver registros de cambios recientes."
+  # Global mode
+  global-on: "&a&l✔ MODO GLOBAL: ACTIVADO"
+  global-off: "&c&l✘ MODO GLOBAL: DESACTIVADO"
+  global-desc1: "&7Cuando activo, todos los cambios"
+  global-desc2: "&7se aplican en TODOS los mundos."
+  # Rule item
+  rule-favorite: "&e⭐ Marcada como Favorita"
+  rule-state: "&fEstado Actual: "
+  rule-left-click: "&7🖱 &fClic Izquierdo: &7Alternar"
+  rule-right-click: "&7🖱 &cClic Derecho: &7Restablecer"
+  rule-shift-click: "&7⌨ &eShift + Clic: &7Favoritar"
+  warning-label: "&c&l⚠ ADVERTENCIA: &7"
+  # History menu
+  history-title: "&8&l📜 Historial de Cambios"
+  history-page: "&fPágina &e%page% &fde &e%total%"
+  history-prev: "&b« Anterior"
+  history-back: "&c&l🔙 MENÚ PRINCIPAL"
+  history-back-desc: "&7Haz clic para volver al menú."
+  history-next: "&bSiguiente »"
+  entry-world: "&7Mundo: &f"
+  entry-player: "&7Jugador: &f"
+  entry-old-value: "&7Valor Antiguo: &c"
+  entry-new-value: "&7Valor Nuevo: &a"
+  # Presets menu
+  presets-title: "&8Gestión de Presets"
+  preset-create-btn: "&aCrear Nuevo Preset"
+  preset-create-desc1: "&7Crea una plantilla a partir de"
+  preset-create-desc2: "&7las reglas actuales de este mundo."
+  preset-back: "&cVolver al Panel"
+  preset-item-prefix: "Preset: "
+  preset-left-click: "&7Clic Izquierdo: &aAplicar"
+  preset-shift-right: "&7Shift + Derecho: &cEliminar"
+  # Comparison menu
+  compare-value: "&7Valor: &e"
+  compare-different: "&c&lDIFERENTE"
+  compare-equal: "&f&lIGUAL"
+  compare-rule: "&7Regla: &f"
+  date-format: "dd/MM/yyyy HH:mm:ss"
+
+translations:
+  doDaylightCycle:
+    name: "Ciclo de Día/Noche"
+    description: "Determina si el tiempo avanza naturalmente."
+    warning: "Pausar el ciclo puede afectar las granjas de aldeanos."
+  doMobSpawning:
+    name: "Aparición de Criaturas"
+    description: "Determina si las criaturas aparecen naturalmente en el mundo."
+  keepInventory:
+    name: "Mantener Inventario"
+    description: "Los jugadores mantienen sus objetos al morir."
+  mobGriefing:
+    name: "Destrucción por Criaturas"
+    description: "Determina si las criaturas pueden modificar bloques (ej: explosión de Creeper)."
+    warning: "¡Desactivar esto impide que los Aldeanos cosechen cultivos!"
+  doFireTick:
+    name: "Propagación de Fuego"
+    description: "Determina si el fuego se propaga y consume bloques."
+    warning: "¡Puede destruir construcciones de madera muy rápidamente!"
+  doWeatherCycle:
+    name: "Ciclo Climático"
+    description: "Determina si el clima cambia (lluvia, truenos)."
+  naturalRegeneration:
+    name: "Regeneración Natural"
+    description: "Los jugadores recuperan salud naturalmente cuando están saciados."
+  randomTickSpeed:
+    name: "Velocidad de Tick Aleatorio"
+    description: "Velocidad con la que las plantas crecen y los bloques se actualizan."
+    warning: "¡Los valores altos causan LAG extremo!"
+  spawnRadius:
+    name: "Radio de Spawn"
+    description: "Radio de chunks alrededor del spawn donde nacen los nuevos jugadores."
+  doInsomnia:
+    name: "Insomnio (Fantasmas)"
+    description: "Determina si los Fantasmas aparecen para jugadores que no duermen."
+  doImmediateRespawn:
+    name: "Reaparición Inmediata"
+    description: "Los jugadores reaparecen inmediatamente sin ver la pantalla de muerte."
+  doTraderSpawning:
+    name: "Aparición de Vendedores"
+    description: "Determina si el Vendedor Ambulante aparece en el mundo."
+  doPatrolSpawning:
+    name: "Aparición de Patrullas"
+    description: "Determina si aparecen patrullas de Saqueadores."
+  drowningDamage:
+    name: "Daño por Ahogamiento"
+    description: "Determina si los jugadores reciben daño al ahogarse."
+  fallDamage:
+    name: "Daño por Caída"
+    description: "Determina si los jugadores reciben daño al caer."
+  fireDamage:
+    name: "Daño por Fuego"
+    description: "Determina si los jugadores reciben daño por fuego/lava."
+  freezeDamage:
+    name: "Daño por Congelación"
+    description: "Determina si los jugadores reciben daño en nieve polvo."
+  showDeathMessages:
+    name: "Mensajes de Muerte"
+    description: "Muestra mensajes en el chat cuando alguien muere."
+  commandBlockOutput:
+    name: "Salida de Command Blocks"
+    description: "Muestra el registro de comandos ejecutados en bloques de comando."
+  logAdminCommands:
+    name: "Registro de Comandos Admin"
+    description: "Registra comandos de administradores en el log del servidor."
+  maxEntityCramming:
+    name: "Límite de Entidades por Bloque"
+    description: "Máximo de entidades que pueden ocupar el mismo bloque."
+  disableRaids:
+    name: "Desactivar Invasiones"
+    description: "Determina si las invasiones de aldeas están desactivadas."
+  doEntityDrops:
+    name: "Drops de Entidades"
+    description: "Determina si las entidades sueltan objetos al morir."
+  doLeveling:
+    name: "Evolución de Experiencia"
+    description: "Determina si los jugadores podem ganhar níveis de experiência."
+  doLimitedCrafting:
+    name: "Fabricación Limitada"
+    description: "Solo se craftan objetos cuyas recetas se han desbloqueado."
+  doMobLoot:
+    name: "Botín de Criaturas"
+    description: "Determina si las criaturas sueltan objetos (que no son drops propios)."
+  doTileDrops:
+    name: "Drops de Bloques"
+    description: "Determina si os bloques sueltan objetos al romperse."
+  doVinesSpread:
+    name: "Propagación de Enredaderas"
+    description: "Determina si as enredaderas crecen y se propagan."
+  doWardenSpawning:
+    name: "Aparición de Warden"
+    description: "Determina si el Warden aparece mediante chilladores."
+  globalSoundEvents:
+    name: "Eventos de Sonido Globlales"
+    description: "Algunos sonidos (como el del Wither) se oyen en todo el mapa."
+  playersSleepingPercentage:
+    name: "Porcentaje para Dormir"
+    description: "Porcentaje de jugadores que deben dormir para saltar la noche."
+  spawnChunkRadius:
+    name: "Radio de Spawn Chunk"
+    description: "Determina el radio de chunks cargados en el spawn."
+  tntExplosionDropDecay:
+    name: "Decaimiento de Drops por TNT"
+    description: "Algunos objetos se pierden en las explosiones de TNT."
+  mobExplosionDropDecay:
+    name: "Decaimiento de Drops por Criaturas"
+    description: "Algunos objetos se pierden en las explosiones de criaturas."
+  blockExplosionDropDecay:
+    name: "Decaimiento de Drops por Bloques"
+    description: "Algunos objetos se pierden en las explosiones de bloques."

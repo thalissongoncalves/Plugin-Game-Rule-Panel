@@ -1,0 +1,232 @@
+# Tradução: Português (Brasil)
+language-name: "Português (BR)"
+
+categories:
+  FAVORITES: "Favoritos"
+  WORLD: "Mundo"
+  PLAYER: "Jogador"
+  MOBS: "Criaturas"
+  DROPS: "Drops & Loot"
+  ADMIN: "Chat & Admin"
+  OTHER: "Outros"
+
+messages:
+  prefix: "&8[&bGameRule&8] &f"
+  no-permission: "&cVocê não tem permissão para usar este comando."
+  only-players: "&cApenas jogadores podem usar este comando."
+  reloaded: "&aConfigurações e idiomas recarregados!"
+  rule-updated: "&aGamerule &b%rule% &aalterada para &f%value%&a."
+  integer-prompt: "&8[&bGRP&8] &eAlterar &b%rule%&7:\n&fDigite o novo &6valor &fno chat.\n&7Instrução: &fPara regra temporária, use: &bvalor:minutos\n&cDigite '&fcancelar&c' para sair e voltar ao menu."
+  integer-success: "&a&l✔ SUCESSO: &fValor de &b%rule% &fdefinido como &e%value%&f."
+  integer-invalid: "&c&l✘ ERRO: &fValor inválido! Digite apenas números."
+  integer-cancelled: "&e&l⚠ CANCELADO: &fOperação de chat interrompida."
+  integer-timeout: "&c&l⌛ TIMEOUT: &fTempo esgotado. Voltando ao menu."
+  lang-changed: "&a&l🌐 IDIOMA: &fAlterado para: &b%lang%&f."
+  lang-list: "&eIdiomas disponíveis: &f%langs%"
+  reset-success: "&c&l🧨 &fRegra &b%rule% &fresetada no mundo &f%world%&f."
+  global-reset-success: "&c&l🧨 &fRegra &b%rule% &fresetada GLOBALMENTE."
+  global-mode-on: "&6&lMODO GLOBAL: &aATIVADO"
+  global-mode-off: "&6&lMODO GLOBAL: &cDESATIVADO"
+  preset-created: "&a&l💾 SUCESSO: &fPreset criado como &b%name%"
+  preset-applied: "&a&l💾 SUCESSO: &fPreset aplicado: &b%name%"
+  preset-deleted: "&c&l🗑 SUCESSO: &fPreset deletado: &b%name%"
+  export-success: "&a&l📦 SUCESSO: &fBackup salvo em &7exports/%world%.yml"
+  confirm-reset-all: "&8[&4&l!&8] &c&lCONFIRME O RESET TOTAL:\n&fVocê está prestes a resetar &nTODAS&f as regras do mundo &b%world%&f.\n&7Digite '&aconfirmar&7' para executar ou '&ccancelar&7' para sair."
+  search-prompt: "&8[&bGRP&8] &e&lBUSCA DE REGRAS:\n&fDigite o &btermo de busca &fno chat para filtrar.\n&7Exemplo: fire, spawn, mob\n&cDigite '&fcancelar&c' para limpar o filtro e voltar."
+  operation-cancelled: "&cOperação cancelada."
+  lang-not-found: "&cIdioma não encontrado!"
+  temporary-rule: "&a&lTEMPORÁRIO: &fRegra &b%rule% &fdefinida para &e%value% &fpor &a%mins% minutos&f."
+  reset-all-success: "&a&l🧨 SUCESSO: &fTodas as regras do mundo &b%world% &fforam resetadas!"
+
+gui:
+  title: "&8Gerenciador de GameRules"
+  previous-page: "&ePágina Anterior"
+  next-page: "&ePróxima Página"
+  current-page: "&7Página %page% de %total%"
+  lang-selector: "&eMudar Idioma"
+  lang-selector-desc: "&7Clique para trocar o idioma."
+  current-lang: "&7Idioma Atual: &f%lang%"
+  click-to-toggle: "&7Clique para alternar"
+  click-to-edit: "&7Clique para editar valor"
+  status-enabled: "&a&lATIVADO"
+  status-disabled: "&c&lDESATIVADO"
+  value: "&7Valor Atual: &f%value%"
+  refresh-button: "&b&l🔄 ATUALIZAR"
+  refresh-desc: "&7Clique para recarregar a interface."
+  back-to-selector: "&c&l🔙 VOLTAR AO SELETOR"
+  back-desc: "&7Clique para voltar aos mundos."
+  # World Selector
+  select-world: "&8Selecione o Mundo"
+  compare-title: "&6Comparar com..."
+  compare-mode-btn: "&6&l🔄 MODO COMPARAÇÃO"
+  compare-mode-desc1: "&7Clique em um mundo, depois em outro"
+  compare-mode-desc2: "&7para ver as diferenças de gamerules."
+  cancel-compare: "&cCancelar Comparação"
+  world-item-prefix: "Mundo: "
+  world-environment: "&7Ambiente: &f"
+  world-active-rules: "&7Regras Ativas: &f"
+  world-click-open: "&b» Clique para Abrir «"
+  world-click-compare: "&e» Clique para Comparar «"
+  # Footer buttons
+  reset-all-btn: "&c&l🧨 RESETAR TUDO"
+  reset-all-desc: "&7Reseta todas as regras deste mundo."
+  search-btn: "&e&l🔍 BUSCAR REGRAS"
+  filter-label: "&7Filtro: &f"
+  filter-none: "Nenhum"
+  presets-btn: "&f&l🛠 PRESETS"
+  presets-desc: "&7Configure perfis de jogo."
+  prev-page-btn: "&b&l« Anterior"
+  prev-page-desc: "&7Voltar página."
+  next-page-btn: "&b&lPróxima »"
+  next-page-desc: "&7Avançar página."
+  history-btn: "&b&l📜 Histórico"
+  history-desc: "&7Ver logs de mudanças recentes."
+  # Global mode
+  global-on: "&a&l✔ MODO GLOBAL: ATIVADO"
+  global-off: "&c&l✘ MODO GLOBAL: DESATIVADO"
+  global-desc1: "&7Quando ativo, todas as mudanças"
+  global-desc2: "&7são aplicadas em TODOS os mundos."
+  # Rule item
+  rule-favorite: "&e⭐ Marcada como Favorita"
+  rule-state: "&fEstado Atual: "
+  rule-left-click: "&7🖱 &fClique Esquerdo: &7Alternar"
+  rule-right-click: "&7🖱 &cClique Direito: &7Resetar"
+  rule-shift-click: "&7⌨ &eShift + Clique: &7Favoritar"
+  warning-label: "&c&l⚠ ATENÇÃO: &7"
+  # History menu
+  history-title: "&8&l📜 Histórico de Alterações"
+  history-page: "&fPágina &e%page% &fde &e%total%"
+  history-prev: "&b« Anterior"
+  history-back: "&c&l🔙 MENU PRINCIPAL"
+  history-back-desc: "&7Clique para voltar ao menu."
+  history-next: "&bPróxima »"
+  entry-world: "&7Mundo: &f"
+  entry-player: "&7Jogador: &f"
+  entry-old-value: "&7Valor Antigo: &c"
+  entry-new-value: "&7Valor Novo: &a"
+  # Presets menu
+  presets-title: "&8Gerenciar Presets"
+  preset-create-btn: "&aCriar novo Preset"
+  preset-create-desc1: "&7Cria um template a partir das"
+  preset-create-desc2: "&7regras atuais deste mundo."
+  preset-back: "&cVoltar ao Painel"
+  preset-item-prefix: "Preset: "
+  preset-left-click: "&7Clique Esquerdo: &aAplicar"
+  preset-shift-right: "&7Shift + Direito: &cDeletar"
+  # Comparison menu
+  compare-value: "&7Valor: &e"
+  compare-different: "&c&lDIFERENTE"
+  compare-equal: "&f&lIGUAL"
+  compare-rule: "&7Regra: &f"
+  date-format: "dd/MM/yyyy HH:mm:ss"
+
+translations:
+  doDaylightCycle:
+    name: "Ciclo de Dia/Noite"
+    description: "Define se o tempo avança naturalmente."
+    warning: "Pausar o ciclo pode afetar farm de villagers."
+  doMobSpawning:
+    name: "Spawning de Monstros"
+    description: "Define se monstros nascem naturalmente no mundo."
+  keepInventory:
+    name: "Manter Inventário"
+    description: "Os jogadores mantêm seus itens ao morrer."
+  mobGriefing:
+    name: "Destruição por Monstros"
+    description: "Define se monstros podem alterar blocos (ex: explosão de Creeper)."
+    warning: "Desativar isso impede Vilões de colher plantações!"
+  doFireTick:
+    name: "Propagação de Fogo"
+    description: "Define se o fogo se espalha e consome blocos."
+    warning: "Pode destruir construções de madeira rapidamente!"
+  doWeatherCycle:
+    name: "Ciclo de Clima"
+    description: "Define se o clima muda (chuva, trovão)."
+  naturalRegeneration:
+    name: "Regeneração Natural"
+    description: "Jogadores recuperam vida naturalmente ao estar com a fome cheia."
+  randomTickSpeed:
+    name: "Velocidade de Tick Aleatório"
+    description: "Velocidade com que plantas crescem e blocos mudam."
+    warning: "Valores altos causam LAG extremo!"
+  spawnRadius:
+    name: "Raio de Spawn"
+    description: "Raio em torno do ponto de spawn onde novos jogadores nascem."
+  doInsomnia:
+    name: "Insônia (Phantoms)"
+    description: "Define se Phantoms nascem para jogadores que não dormem."
+  doImmediateRespawn:
+    name: "Respawn Imediato"
+    description: "Jogadores renascem instantaneamente sem ver a tela de morte."
+  doTraderSpawning:
+    name: "Spawn de Vendedores"
+    description: "Define se o Vendedor Viajante aparece no mundo."
+  doPatrolSpawning:
+    name: "Spawn de Patrulhas"
+    description: "Define se patrulhas de Pillagers aparecem."
+  drowningDamage:
+    name: "Dano de Afogamento"
+    description: "Define se os jogadores sofrem dano ao se afogar."
+  fallDamage:
+    name: "Dano de Queda"
+    description: "Define se os jogadores sofrem dano ao cair."
+  fireDamage:
+    name: "Dano de Fogo"
+    description: "Define se os jogadores sofrem dano por fogo/lava."
+  freezeDamage:
+    name: "Dano de Congelamento"
+    description: "Define se os jogadores sofrem dano em neve fofa."
+  showDeathMessages:
+    name: "Mensagens de Morte"
+    description: "Exibe mensagens no chat quando alguém morre."
+  commandBlockOutput:
+    name: "Saída de Command Blocks"
+    description: "Exibe o log de comandos executados por blocos de comando."
+  logAdminCommands:
+    name: "Log de Comandos Admin"
+    description: "Registra comandos de administradores no log do servidor."
+  maxEntityCramming:
+    name: "Limite por Bloco"
+    description: "Máximo de entidades que podem ocupar o mesmo bloco."
+  disableRaids:
+    name: "Desativar Raids"
+    description: "Define se as invasões de vilas estão desativadas."
+  doEntityDrops:
+    name: "Drops de Entidades"
+    description: "Define se entidades derrubam itens ao morrer."
+  doLeveling:
+    name: "Evolução"
+    description: "Define se os jogadores podem ganhar níveis de experiência."
+  doLimitedCrafting:
+    name: "Crafting Limitado"
+    description: "Jogadores só podem craftar itens cujas receitas desbloquearam."
+  doMobLoot:
+    name: "Loot de Monstros"
+    description: "Define se monstros deixam itens (que não são mob drops)."
+  doTileDrops:
+    name: "Drops de Blocos"
+    description: "Define se blocos derrubam itens ao serem quebrados."
+  doVinesSpread:
+    name: "Propagação de Vinhas"
+    description: "Define se as vinhas crescem e se espalham."
+  doWardenSpawning:
+    name: "Spawn do Warden"
+    description: "Define se o Warden nasce através de shrieks."
+  globalSoundEvents:
+    name: "Sons Globais"
+    description: "Alguns sons (como o do Wither) são ouvidos em todo o mapa."
+  playersSleepingPercentage:
+    name: "Porcentagem para Dormir"
+    description: "Porcentagem de jogadores que precisam dormir para pular a noite."
+  spawnChunkRadius:
+    name: "Raio de Spawn Chunk"
+    description: "Define o raio de chunks carregados ao redor do spawn."
+  tntExplosionDropDecay:
+    name: "Decaimento de Drop de TNT"
+    description: "Alguns itens de explosões de TNT são perdidos."
+  mobExplosionDropDecay:
+    name: "Decaimento de Drop de Monstros"
+    description: "Alguns itens de explosões de monstros são perdidos."
+  blockExplosionDropDecay:
+    name: "Decaimento de Drop de Blocos"
+    description: "Alguns itens de explosões de blocos são perdidos."
